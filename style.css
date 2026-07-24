@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url("nature-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    color:#fff;
+}
+
+/* Navbar */
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 0;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#9ef09b;
+}
+
+.join-btn{
+    text-decoration:none;
+    color:#fff;
+    background:#86c47d;
+    padding:12px 28px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.join-btn:hover{
+    background:#6bb765;
+}
+
+/* Hero */
+
+.hero{
+    width:90%;
+    margin:auto;
+    min-height:85vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.content{
+    width:50%;
+}
+
+.content h3{
+    font-family:'Dancing Script',cursive;
+    color:#ffc2d8;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.content h1{
+    font-size:85px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.content p{
+    font-size:22px;
+    line-height:1.8;
+    max-width:550px;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    color:#fff;
+    background:#86c47d;
+    padding:16px 40px;
+    border-radius:40px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6bb765;
+    transform:translateY(-3px);
+}
+
+.image{
+    width:40%;
+    text-align:right;
+}
+
+.image img{
+    width:100%;
+    max-width:500px;
+    filter:drop-shadow(0 15px 30px rgba(0,0,0,.4));
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+    padding:40px 0;
+}
+
+.content{
+    width:100%;
+}
+
+.image{
+    width:100%;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.content h1{
+    font-size:55px;
+}
+
+.content h3{
+    font-size:45px;
+}
+
+.content p{
+    font-size:18px;
+    margin:auto;
+    margin-bottom:30px;
+}
+}
